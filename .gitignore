@@ -1,0 +1,15 @@
+# Local scratch folder at repo root (not part of submission)
+/test/
+
+# Assignment: do not commit dependencies or build output
+node_modules/
+dist/
+
+# Secrets (course: put keys in Canvas “private info” if needed)
+.env
+.env.*
+!.env.example
+
+# npm noise + macOS
+npm-debug.log*
+.DS_Store

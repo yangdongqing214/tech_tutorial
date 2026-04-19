@@ -1,0 +1,47 @@
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.5rem 1.75rem;
+  box-shadow: 0 4px 24px rgba(26, 26, 46, 0.08);
+}
+
+.card h2 {
+  margin: 0 0 1rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 0 0 1rem;
+}
+
+@media (max-width: 520px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.row label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #3d5a80;
+}
+
+.row input {
+  padding: 0.5rem 0.65rem;
+  border: 1px solid #c5cde0;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.result {
+  margin: 0;
+  padding: 0.75rem 1rem;
+  background: #e8f5e9;
+  border-radius: 8px;
+}
